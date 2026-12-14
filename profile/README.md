@@ -5,4 +5,4 @@ This organization serves as the main spot for all things Hexalon. You can find o
 If you have any questions at all about anything, here is how to contact me (the repository/organization owner):
 * Email: me@gamingto12.me
 * Discord: gamingto12
-* My Discord server: https://gamingto12.me/discord
+* Join the official Hexalon Discord server: https://gamingto12.me/discord
